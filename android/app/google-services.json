@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663167311512",
+    "project_id": "acnedetection-5fcf1",
+    "storage_bucket": "acnedetection-5fcf1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663167311512:android:74c49318d4d2d1c0b9baed",
+        "android_client_info": {
+          "package_name": "com.example.acne_detection"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl__r-WSCcmxEPhU1pKWdlgAcohcCvwW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
