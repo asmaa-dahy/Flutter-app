@@ -59,3 +59,8 @@ build/
 build/
 *.zip
 *.rar
+.idea/
+.vscode/
+build/
+*.zip
+*.rar
