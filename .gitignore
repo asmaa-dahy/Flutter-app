@@ -49,3 +49,8 @@ app.*.map.json
 build/
 *.zip
 *.rar
+.idea/
+.vscode/
+build/
+*.zip
+*.rar
